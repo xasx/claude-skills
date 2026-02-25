@@ -1,6 +1,6 @@
 ---
 name: replace-lib
-description: Analyzes code and recommends replacing frameworks or libraries with better alternatives, native platform APIs, or simpler custom implementations.
+description: Use when reviewing code dependencies and wanting to identify libraries or frameworks that should be replaced with native APIs, modern alternatives, or simpler custom implementations.
 ---
 
 Analyze the following code with regard to the frameworks and libraries used.

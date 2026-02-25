@@ -1,6 +1,6 @@
 ---
 name: do-replace
-description: Performs a single library or framework replacement in the provided code, including explanation and caveats.
+description: Use when replacing a specific library or framework in existing code and wanting migrated code with an explanation of changes and potential caveats.
 ---
 
 Replace the usage of [LIBRARY/FRAMEWORK] with [REPLACEMENT] in the following code.
